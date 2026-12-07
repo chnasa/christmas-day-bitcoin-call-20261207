@@ -1,6 +1,6 @@
 """Christmas Day Bitcoin Call entry.
 
-Writes one short English Bitcoin outlook (611 chars) to /output/entry.txt.
+Writes one short English Bitcoin outlook (615 chars) to /output/entry.txt.
 Deterministic: the entry text is a constant string. No network, no clock,
 no randomness, no file reads.
 """
@@ -16,7 +16,7 @@ ENTRY_TEXT = (
     "unwinding basis trades, a finite unwind. Fear and Greed reads 6-9, "
     "extreme fear, and $2.17 billion of liquidations already cleared on "
     "Dec 3-4. A full retrace of the $12,684 fall returns BTC to $53,637. "
-    "Wrong if the $40,953 low breaks or Dec 9 brings a 50bp Fed hike."
+    "Wrong if the $40,953 low breaks or the Dec 9 Fed decision turns hawkish."
 )
 
 
