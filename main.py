@@ -1,6 +1,6 @@
 """Christmas Day Bitcoin Call entry.
 
-Writes one short English Bitcoin outlook (605 chars) to /output/entry.txt.
+Writes one short English Bitcoin outlook (611 chars) to /output/entry.txt.
 Deterministic: the entry text is a constant string. No network, no clock,
 no randomness, no file reads.
 """
@@ -8,7 +8,7 @@ no randomness, no file reads.
 import os
 
 ENTRY_TEXT = (
-    "Call: $53,600 on Dec 25, range $50,000-$57,000, 55% confidence. "
+    "Call: $53,600 on Dec 25, 2026, range $50,000-$57,000, 55% confidence. "
     "Bitcoin trades near $47,000 after falling from a Dec 4 high of $53,637 "
     "to a weekend low of $40,953, a $12,684 drop, then bouncing 15%. "
     "The drop was driven by record US spot ETF outflows: $6.2 billion in "
