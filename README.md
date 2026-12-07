@@ -12,7 +12,7 @@ A short, evidence-based Bitcoin outlook in English that ends with one Christmas 
 python3 main.py
 ```
 
-Writes the entry text to `/output/entry.txt` (793 characters, UTF-8).
+Writes the entry text to `/output/entry.txt` (786 characters, UTF-8).
 
 ---
 
