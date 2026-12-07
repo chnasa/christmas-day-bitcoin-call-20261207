@@ -1,6 +1,6 @@
 """Christmas Day Bitcoin Call entry.
 
-Writes one short English Bitcoin outlook (615 chars) to /output/entry.txt.
+Writes one short English Bitcoin outlook (619 chars) to /output/entry.txt.
 Deterministic: the entry text is a constant string. No network, no clock,
 no randomness, no file reads.
 """
